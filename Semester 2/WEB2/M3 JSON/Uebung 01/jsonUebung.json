@@ -1,0 +1,12 @@
+{
+    "name": "Anna",
+    "alter": 35,
+    "sprachen": ["Deutsch", "Englisch"],
+    "adresse": "Hauptstrasse 114, 8401 Kalsdorf bei Graz",
+    "fahrzeuge": [
+        {"marke": "BMW", "fahrzeugtyp": "Motorrad"},
+        {"marke": "Tesla", "fahrzeugtyp": "Auto"},
+        {"marke": "KTM", "fahrzeugtyp": "Fahrrad"}
+    ],
+    "bestenFreunden": ["Max", "Nadine", "Tanja"]
+}
