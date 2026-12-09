@@ -1,0 +1,16 @@
+C:\Users\kathi\Documents\FHC02\Semester 2\Interaktive Systeme\DataBinding\MovieReviewSystem\obj\Debug\MovieReviewSystem.csproj.AssemblyReference.cache
+C:\Users\kathi\Documents\FHC02\Semester 2\Interaktive Systeme\DataBinding\MovieReviewSystem\obj\Debug\MainWindow.g.cs
+C:\Users\kathi\Documents\FHC02\Semester 2\Interaktive Systeme\DataBinding\MovieReviewSystem\obj\Debug\App.g.cs
+C:\Users\kathi\Documents\FHC02\Semester 2\Interaktive Systeme\DataBinding\MovieReviewSystem\obj\Debug\GeneratedInternalTypeHelper.g.cs
+C:\Users\kathi\Documents\FHC02\Semester 2\Interaktive Systeme\DataBinding\MovieReviewSystem\obj\Debug\MovieReviewSystem_MarkupCompile.cache
+C:\Users\kathi\Documents\FHC02\Semester 2\Interaktive Systeme\DataBinding\MovieReviewSystem\obj\Debug\MovieReviewSystem_MarkupCompile.lref
+C:\Users\kathi\Documents\FHC02\Semester 2\Interaktive Systeme\DataBinding\MovieReviewSystem\obj\Debug\MovieReviewSystem.exe
+C:\Users\kathi\Documents\FHC02\Semester 2\Interaktive Systeme\DataBinding\MovieReviewSystem\obj\Debug\MovieReviewSystem.pdb
+C:\Users\kathi\Documents\FHC02\Semester 2\Interaktive Systeme\DataBinding\MovieReviewSystem\bin\Debug\MovieReviewSystem.exe.config
+C:\Users\kathi\Documents\FHC02\Semester 2\Interaktive Systeme\DataBinding\MovieReviewSystem\bin\Debug\MovieReviewSystem.exe
+C:\Users\kathi\Documents\FHC02\Semester 2\Interaktive Systeme\DataBinding\MovieReviewSystem\bin\Debug\MovieReviewSystem.pdb
+C:\Users\kathi\Documents\FHC02\Semester 2\Interaktive Systeme\DataBinding\MovieReviewSystem\obj\Debug\MainWindow.baml
+C:\Users\kathi\Documents\FHC02\Semester 2\Interaktive Systeme\DataBinding\MovieReviewSystem\obj\Debug\MovieReviewSystem.g.resources
+C:\Users\kathi\Documents\FHC02\Semester 2\Interaktive Systeme\DataBinding\MovieReviewSystem\obj\Debug\MovieReviewSystem.Properties.Resources.resources
+C:\Users\kathi\Documents\FHC02\Semester 2\Interaktive Systeme\DataBinding\MovieReviewSystem\obj\Debug\MovieReviewSystem.csproj.GenerateResource.cache
+C:\Users\kathi\Documents\FHC02\Semester 2\Interaktive Systeme\DataBinding\MovieReviewSystem\obj\Debug\MovieReviewSystem.csproj.CoreCompileInputs.cache

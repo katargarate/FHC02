@@ -1,0 +1,109 @@
+﻿<Window x:Class="BankKontoEroeffnung.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:BankKontoEroeffnung"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid Margin="20">
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- Persönliche Daten -->
+        <StackPanel Grid.Row="0">
+
+            <TextBlock Text="Bankkontoeröffnungsformular"
+                       FontSize="22"
+                       FontWeight="Bold"
+                       Margin="0,0,0,20"
+                       HorizontalAlignment="Center"/>
+
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="150"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                </Grid.RowDefinitions>
+
+                <TextBlock Text="Vorname" VerticalAlignment="Center"
+                           Margin="0,5"/>
+                <TextBox Grid.Column="1" Margin="0,5" Padding="5" Background="#FFD7E3FF"/>
+
+                <TextBlock Text="Nachname" Grid.Row="1"
+                           VerticalAlignment="Center" Margin="0,5"/>
+                <TextBox Grid.Row="1" Grid.Column="1"
+                         Margin="0,5" Padding="5" Background="#FFD7E3FF"/>
+
+                <TextBlock Text="Geburtstag" Grid.Row="2"
+                           VerticalAlignment="Center" Margin="0,5"/>
+                <DatePicker Grid.Row="2" Grid.Column="1"
+                            Margin="0,5"/>
+
+                <TextBlock Text="Geschlecht" Grid.Row="3"
+                           VerticalAlignment="Center" Margin="0,5"/>
+
+                <StackPanel Grid.Row="3" Grid.Column="1"
+                            Orientation="Horizontal" Margin="0,5">
+                    <RadioButton Content="Männlich"
+                                 GroupName="Geschlecht"/>
+                    <RadioButton Content="Weiblich"
+                                 GroupName="Geschlecht"
+                                 Margin="15,0"/>
+                    <RadioButton Content="Divers"
+                                 GroupName="Geschlecht"/>
+                </StackPanel>
+
+                <TextBlock Text="Art des Kontos" Grid.Row="4"
+                           VerticalAlignment="Center" Margin="0,5"/>
+
+                <ComboBox Grid.Row="4" Grid.Column="1"
+                          Margin="0,5" Padding="5">
+                    <ComboBoxItem Content="Privat"/>
+                    <ComboBoxItem Content="Geschäftlich"/>
+                </ComboBox>
+
+            </Grid>
+
+        </StackPanel>
+
+        <!-- Weitere Angaben -->
+        <Expander Grid.Row="1"
+                  Header="Pssssssst"
+                  Margin="0,20,0,0">
+
+            <StackPanel Margin="10">
+                <TextBlock Text="Wie klein ist dein Papa's Kopf??"
+                           Margin="0,5"/>
+
+                <ComboBox>
+                    <ComboBoxItem Content="Gar nicht groß"/>
+                    <ComboBoxItem Content="ziemlich klein"/>
+                    <ComboBoxItem Content="winzig"/>
+                </ComboBox>
+
+                <TextBlock Text="Umfang des Kopfes deines Vaters:"  Grid.Row="1"
+           VerticalAlignment="Center" Margin="0,5"/>
+                <TextBox Grid.Row="1" Grid.Column="1"
+         Margin="0,5" Padding="5"/>
+
+                <TextBlock Text="Wieso hat dein Papa so ein kleinen Kopf????"  Grid.Row="1"
+           VerticalAlignment="Center" Margin="0,5"/>
+                <TextBox Grid.Row="1" Grid.Column="1"
+         Margin="0,5" Padding="5"/>
+            </StackPanel>
+
+        </Expander>
+
+    </Grid>
+</Window>

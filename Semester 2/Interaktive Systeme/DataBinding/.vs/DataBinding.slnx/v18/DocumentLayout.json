@@ -1,0 +1,170 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kathi\\Documents\\FHC02\\Semester 2\\Interaktive Systeme\\DataBinding\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{99D03A34-B00A-49EB-8BFF-FA025FBD8D70}|MovieReviewSystem\\MovieReviewSystem.csproj|c:\\users\\kathi\\documents\\fhc02\\semester 2\\interaktive systeme\\databinding\\moviereviewsystem\\models\\moviereview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99D03A34-B00A-49EB-8BFF-FA025FBD8D70}|MovieReviewSystem\\MovieReviewSystem.csproj|solutionrelative:moviereviewsystem\\models\\moviereview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99D03A34-B00A-49EB-8BFF-FA025FBD8D70}|MovieReviewSystem\\MovieReviewSystem.csproj|c:\\users\\kathi\\documents\\fhc02\\semester 2\\interaktive systeme\\databinding\\moviereviewsystem\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{99D03A34-B00A-49EB-8BFF-FA025FBD8D70}|MovieReviewSystem\\MovieReviewSystem.csproj|solutionrelative:moviereviewsystem\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99D03A34-B00A-49EB-8BFF-FA025FBD8D70}|MovieReviewSystem\\MovieReviewSystem.csproj|c:\\users\\kathi\\documents\\fhc02\\semester 2\\interaktive systeme\\databinding\\moviereviewsystem\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99D03A34-B00A-49EB-8BFF-FA025FBD8D70}|MovieReviewSystem\\MovieReviewSystem.csproj|solutionrelative:moviereviewsystem\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2ADABD14-478D-4D5F-A9DA-8811F9145D6E}|DataBinding\\DataBinding.csproj|C:\\Users\\kathi\\Documents\\FHC02\\Semester 2\\Interaktive Systeme\\DataBinding\\databinding\\models\\rechteck.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2ADABD14-478D-4D5F-A9DA-8811F9145D6E}|DataBinding\\DataBinding.csproj|solutionrelative:databinding\\models\\rechteck.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1655CEBF-AC4A-4B38-A304-F75C97430DF0}|BasicCalculator\\BasicCalculator.csproj|c:\\users\\kathi\\documents\\fhc02\\semester 2\\interaktive systeme\\databinding\\basiccalculator\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{1655CEBF-AC4A-4B38-A304-F75C97430DF0}|BasicCalculator\\BasicCalculator.csproj|solutionrelative:basiccalculator\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1655CEBF-AC4A-4B38-A304-F75C97430DF0}|BasicCalculator\\BasicCalculator.csproj|c:\\users\\kathi\\documents\\fhc02\\semester 2\\interaktive systeme\\databinding\\basiccalculator\\models\\calculatorhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1655CEBF-AC4A-4B38-A304-F75C97430DF0}|BasicCalculator\\BasicCalculator.csproj|solutionrelative:basiccalculator\\models\\calculatorhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2ADABD14-478D-4D5F-A9DA-8811F9145D6E}|DataBinding\\DataBinding.csproj|C:\\Users\\kathi\\Documents\\FHC02\\Semester 2\\Interaktive Systeme\\DataBinding\\databinding\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{2ADABD14-478D-4D5F-A9DA-8811F9145D6E}|DataBinding\\DataBinding.csproj|solutionrelative:databinding\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2ADABD14-478D-4D5F-A9DA-8811F9145D6E}|DataBinding\\DataBinding.csproj|c:\\users\\kathi\\documents\\fhc02\\semester 2\\interaktive systeme\\databinding\\databinding\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2ADABD14-478D-4D5F-A9DA-8811F9145D6E}|DataBinding\\DataBinding.csproj|solutionrelative:databinding\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1655CEBF-AC4A-4B38-A304-F75C97430DF0}|BasicCalculator\\BasicCalculator.csproj|c:\\users\\kathi\\documents\\fhc02\\semester 2\\interaktive systeme\\databinding\\basiccalculator\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1655CEBF-AC4A-4B38-A304-F75C97430DF0}|BasicCalculator\\BasicCalculator.csproj|solutionrelative:basiccalculator\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MovieReview.cs",
+              "DocumentMoniker": "C:\\Users\\kathi\\Documents\\FHC02\\Semester 2\\Interaktive Systeme\\DataBinding\\MovieReviewSystem\\Models\\MovieReview.cs",
+              "RelativeDocumentMoniker": "MovieReviewSystem\\Models\\MovieReview.cs",
+              "ToolTip": "C:\\Users\\kathi\\Documents\\FHC02\\Semester 2\\Interaktive Systeme\\DataBinding\\MovieReviewSystem\\Models\\MovieReview.cs",
+              "RelativeToolTip": "MovieReviewSystem\\Models\\MovieReview.cs",
+              "ViewState": "AgIAAE4AAAAAMzMzMzMTwFkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T13:34:10.606Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\kathi\\Documents\\FHC02\\Semester 2\\Interaktive Systeme\\DataBinding\\MovieReviewSystem\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MovieReviewSystem\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\kathi\\Documents\\FHC02\\Semester 2\\Interaktive Systeme\\DataBinding\\MovieReviewSystem\\MainWindow.xaml",
+              "RelativeToolTip": "MovieReviewSystem\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-03T13:30:41.597Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\kathi\\Documents\\FHC02\\Semester 2\\Interaktive Systeme\\DataBinding\\MovieReviewSystem\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MovieReviewSystem\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\kathi\\Documents\\FHC02\\Semester 2\\Interaktive Systeme\\DataBinding\\MovieReviewSystem\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MovieReviewSystem\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T13:30:41.421Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CalculatorHelper.cs",
+              "DocumentMoniker": "C:\\Users\\kathi\\Documents\\FHC02\\Semester 2\\Interaktive Systeme\\DataBinding\\BasicCalculator\\Models\\CalculatorHelper.cs",
+              "RelativeDocumentMoniker": "BasicCalculator\\Models\\CalculatorHelper.cs",
+              "ToolTip": "C:\\Users\\kathi\\Documents\\FHC02\\Semester 2\\Interaktive Systeme\\DataBinding\\BasicCalculator\\Models\\CalculatorHelper.cs",
+              "RelativeToolTip": "BasicCalculator\\Models\\CalculatorHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T13:19:46.573Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\kathi\\Documents\\FHC02\\Semester 2\\Interaktive Systeme\\DataBinding\\BasicCalculator\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "BasicCalculator\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\kathi\\Documents\\FHC02\\Semester 2\\Interaktive Systeme\\DataBinding\\BasicCalculator\\MainWindow.xaml",
+              "RelativeToolTip": "BasicCalculator\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-03T12:38:38.948Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Rechteck.cs",
+              "DocumentMoniker": "C:\\Users\\kathi\\Documents\\FHC02\\Semester 2\\Interaktive Systeme\\DataBinding\\DataBinding\\Models\\Rechteck.cs",
+              "RelativeDocumentMoniker": "DataBinding\\Models\\Rechteck.cs",
+              "ToolTip": "C:\\Users\\kathi\\Documents\\FHC02\\Semester 2\\Interaktive Systeme\\DataBinding\\DataBinding\\Models\\Rechteck.cs",
+              "RelativeToolTip": "DataBinding\\Models\\Rechteck.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-12T13:05:10.695Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\kathi\\Documents\\FHC02\\Semester 2\\Interaktive Systeme\\DataBinding\\BasicCalculator\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "BasicCalculator\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\kathi\\Documents\\FHC02\\Semester 2\\Interaktive Systeme\\DataBinding\\BasicCalculator\\MainWindow.xaml.cs",
+              "RelativeToolTip": "BasicCalculator\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T12:38:38.8Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\kathi\\Documents\\FHC02\\Semester 2\\Interaktive Systeme\\DataBinding\\DataBinding\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "DataBinding\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\kathi\\Documents\\FHC02\\Semester 2\\Interaktive Systeme\\DataBinding\\DataBinding\\MainWindow.xaml",
+              "RelativeToolTip": "DataBinding\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-12T13:00:44.17Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\kathi\\Documents\\FHC02\\Semester 2\\Interaktive Systeme\\DataBinding\\DataBinding\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "DataBinding\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\kathi\\Documents\\FHC02\\Semester 2\\Interaktive Systeme\\DataBinding\\DataBinding\\MainWindow.xaml.cs",
+              "RelativeToolTip": "DataBinding\\MainWindow.xaml.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAxwBgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-12T13:00:44.081Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
