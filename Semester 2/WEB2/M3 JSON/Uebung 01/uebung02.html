@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do Liste mit JSON</title>
+</head>
+
+<body>
+
+    <h1>To-Do Liste</h1>
+    <ul id="todoList">
+        <!-- Die Aufgaben werden hier eingefügt -->
+    </ul>
+
+    <input type="text" id="newTaskInput" placeholder="Neue Aufgabe hinzufügen" />
+    <button id="addTaskBtn">Aufgabe hinzufügen</button>
+
+    <br /><br />
+
+    <input type="number" id="deleteTaskInput" placeholder="ID der Aufgabe zum Löschen" />
+    <button id="deleteTaskBtn">Aufgabe löschen</button>
+
+    <br /><br />
+
+    <button id="exportJsonBtn">Als JSON exportieren</button>
+
+    <script>
+        
+        const jsonString = `{
+            "toDoList": [
+                {"id":1,"todo":"Milch kaufen"},
+                {"id":2,"todo":"Brot kaufen"},
+                {"id":3,"todo":"Für Prüfung lernen"}
+            ]
+        }`;
+
+        // Schritt 1: Parsen Sie dieses JSON in ein JS-Objekt namens „todoListe“
+        const toDoListe = JSON.parse(jsonString);
+
+        // gleichzeitig die Liste in der HTML-Datei anzeigen
+        updateToDoList();
+
+        // Schritt 2: Geben Sie lediglich das zweite Objekt (ID=2) in die Console aus
+        console.log("Second task:", toDoListe.toDoList[1]);
+
+        // Schritt 3: Fügen Sie der Liste mittels Button eine neue Aufgabe hinzu
+        let addTaskBtn = document.getElementById("addTaskBtn");
+
+        addTaskBtn.addEventListener("click", () => {
+            let newTask = document.getElementById("newTaskInput").value;
+            if (newTask) {
+                let newId = toDoListe.toDoList.length + 1;
+                toDoListe.toDoList.push({ "id": newId, "todo": newTask });
+                updateToDoList();
+            }
+        });
+
+        // Schritt 4: Aufgabe löschen anhand der ID
+        let deleteTaskBtn = document.getElementById("deleteTaskBtn");
+
+        deleteTaskBtn.addEventListener("click", () => {
+            let input = document.getElementById("deleteTaskInput");
+            let taskId = parseInt(input.value);
+
+            // check if theres a corresponding task with the given ID
+            if (isNaN(taskId)) {
+                alert("Bitte geben Sie eine gültige ID ein.");
+                return;
+            } 
+            const index = toDoListe.toDoList.findIndex(task => task.id === taskId);
+            
+            if (index !== -1) {
+                toDoListe.toDoList.splice(index, 1);
+            } else {
+                alert("Aufgabe mit der angegebenen ID nicht gefunden.");
+            }
+            
+            updateToDoList();
+        });
+
+
+        // Schritt 5: Liste als JSON exportieren und in die Konsole ausgeben
+        console.log(JSON.stringify(toDoListe));
+
+        function updateToDoList() {
+            const toDoListElement = document.getElementById("todoList");
+
+            // Clear the existing list
+            toDoListElement.innerHTML = "";
+
+            // Populate the list with updated tasks
+            toDoListe.toDoList.forEach(task => {
+                const li = document.createElement("li");
+                li.textContent = `ID: ${task.id}, Task: ${task.todo}`;
+                toDoListElement.appendChild(li);
+            });
+        }
+
+    </script>
+
+</body>
+
+</html>
