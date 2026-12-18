@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="BasicWindowsApp/BasicWindowsApp.csproj" Id="66e7b169-0067-4209-bb48-9338bf8277d5" />
+  <Project Path="MovieShelf/MovieShelf.csproj" Id="f9d455c8-c83c-4521-84ba-8ce1e1d42fb7" />
+</Solution>

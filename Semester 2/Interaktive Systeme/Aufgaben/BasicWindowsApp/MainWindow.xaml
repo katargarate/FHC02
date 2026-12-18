@@ -1,0 +1,74 @@
+﻿<Window x:Class="BasicWindowsApp.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:BasicWindowsApp"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <!-- Layout-Container 1: DockPanel -->
+    <DockPanel>
+
+        <!-- Items-Control: Menu | Attached Property: DockPanel.Dock -->
+        <Menu DockPanel.Dock="Top">
+            <!-- Headered-Control: MenuItem -->
+            <MenuItem Header="_Datei">
+                <MenuItem Header="_Neu" Click="Neu_Click"/>
+                <Separator/>
+                <MenuItem Header="_Beenden" Click="Beenden_Click"/>
+            </MenuItem>
+        </Menu>
+
+        <!-- Items-Control: StatusBar -->
+        <StatusBar DockPanel.Dock="Bottom">
+            <TextBlock x:Name="StatusAnzeige"/>
+        </StatusBar>
+
+        <!-- Items-Control und Content-Container: TabControl -->
+        <TabControl>
+            <!-- Headered-Control: TabItem -->
+            <TabItem Header="Start">
+
+                <!-- Layout-Container 2: Grid -->
+                <Grid Margin="10">
+                    <!-- Property-Element-Syntax -->
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="*"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+
+                    <!-- Headered-Control: GroupBox | Attached Property: Grid.Row -->
+                    <GroupBox Grid.Row="0" Header="Eingabe">
+                        <!-- Layout-Container 3: StackPanel -->
+                        <StackPanel Margin="5">
+                            <!-- Content-Control: Label -->
+                            <Label Content="_Text:" Target="{Binding ElementName=Eingabe}"/>
+                            <TextBox x:Name="Eingabe"/>
+                            <!-- Content-Control: CheckBox -->
+                            <CheckBox x:Name="Wichtig" Content="Wichtig" Margin="0,5"/>
+                            <!-- Content-Control: Button (Property-Element-Syntax) -->
+                            <Button Click="Hinzufuegen_Click" HorizontalAlignment="Left" Padding="10,2">
+                                <Button.Content>
+                                    <TextBlock Text="Hinzufügen"/>
+                                </Button.Content>
+                            </Button>
+                        </StackPanel>
+                    </GroupBox>
+
+                    <!-- Items-Control: ListBox -->
+                    <ListBox x:Name="Liste" Grid.Row="1" Margin="0,10"/>
+
+                    <!-- Headered-Control: Expander -->
+                    <Expander Grid.Row="2" Header="Hilfe">
+                        <TextBlock Text="Text eingeben und auf Hinzufügen klicken."/>
+                    </Expander>
+                </Grid>
+            </TabItem>
+
+            <TabItem Header="Info">
+                <TextBlock Margin="10" Text="Einfache WPF-Demo"/>
+            </TabItem>
+        </TabControl>
+    </DockPanel>
+</Window>

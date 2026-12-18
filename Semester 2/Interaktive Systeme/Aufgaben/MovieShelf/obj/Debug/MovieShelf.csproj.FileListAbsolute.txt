@@ -1,0 +1,15 @@
+C:\Users\kat\Documents\FHC02\Semester 2\Interaktive Systeme\Aufgaben\MovieShelf\bin\Debug\MovieShelf.exe.config
+C:\Users\kat\Documents\FHC02\Semester 2\Interaktive Systeme\Aufgaben\MovieShelf\bin\Debug\MovieShelf.exe
+C:\Users\kat\Documents\FHC02\Semester 2\Interaktive Systeme\Aufgaben\MovieShelf\bin\Debug\MovieShelf.pdb
+C:\Users\kat\Documents\FHC02\Semester 2\Interaktive Systeme\Aufgaben\MovieShelf\obj\Debug\MovieShelf.csproj.AssemblyReference.cache
+C:\Users\kat\Documents\FHC02\Semester 2\Interaktive Systeme\Aufgaben\MovieShelf\obj\Debug\MainWindow.g.cs
+C:\Users\kat\Documents\FHC02\Semester 2\Interaktive Systeme\Aufgaben\MovieShelf\obj\Debug\App.g.cs
+C:\Users\kat\Documents\FHC02\Semester 2\Interaktive Systeme\Aufgaben\MovieShelf\obj\Debug\GeneratedInternalTypeHelper.g.cs
+C:\Users\kat\Documents\FHC02\Semester 2\Interaktive Systeme\Aufgaben\MovieShelf\obj\Debug\MovieShelf_MarkupCompile.cache
+C:\Users\kat\Documents\FHC02\Semester 2\Interaktive Systeme\Aufgaben\MovieShelf\obj\Debug\MainWindow.baml
+C:\Users\kat\Documents\FHC02\Semester 2\Interaktive Systeme\Aufgaben\MovieShelf\obj\Debug\MovieShelf.g.resources
+C:\Users\kat\Documents\FHC02\Semester 2\Interaktive Systeme\Aufgaben\MovieShelf\obj\Debug\MovieShelf.Properties.Resources.resources
+C:\Users\kat\Documents\FHC02\Semester 2\Interaktive Systeme\Aufgaben\MovieShelf\obj\Debug\MovieShelf.csproj.GenerateResource.cache
+C:\Users\kat\Documents\FHC02\Semester 2\Interaktive Systeme\Aufgaben\MovieShelf\obj\Debug\MovieShelf.csproj.CoreCompileInputs.cache
+C:\Users\kat\Documents\FHC02\Semester 2\Interaktive Systeme\Aufgaben\MovieShelf\obj\Debug\MovieShelf.exe
+C:\Users\kat\Documents\FHC02\Semester 2\Interaktive Systeme\Aufgaben\MovieShelf\obj\Debug\MovieShelf.pdb
