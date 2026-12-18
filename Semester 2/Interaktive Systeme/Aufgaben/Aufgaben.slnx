@@ -1,4 +1,5 @@
 <Solution>
   <Project Path="BasicWindowsApp/BasicWindowsApp.csproj" Id="66e7b169-0067-4209-bb48-9338bf8277d5" />
-  <Project Path="MovieShelf/MovieShelf.csproj" Id="f9d455c8-c83c-4521-84ba-8ce1e1d42fb7" />
+  <Project Path="MovieReviewSystem/MovieReviewSystem.csproj" Id="99d03a34-b00a-49eb-8bff-fa025fbd8d70" />
+  <Project Path="PlantTracker/PlantTracker.csproj" Id="5350968b-4543-475a-a47b-5c2aa2960171" />
 </Solution>

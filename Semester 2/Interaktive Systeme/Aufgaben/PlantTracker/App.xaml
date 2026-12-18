@@ -1,7 +1,7 @@
-﻿<Application x:Class="MovieShelf.App"
+﻿<Application x:Class="PlantTracker.App"
              xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-             xmlns:local="clr-namespace:MovieShelf"
+             xmlns:local="clr-namespace:PlantTracker"
              StartupUri="MainWindow.xaml">
     <Application.Resources>
          

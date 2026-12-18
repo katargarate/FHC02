@@ -8,7 +8,7 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-namespace MovieShelf.Properties
+namespace PlantTracker.Properties
 {
 
 

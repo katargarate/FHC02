@@ -1,0 +1,66 @@
+﻿<Window x:Class="PlantTracker.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Plant Tracker" Width="500" Height="320"
+        Background="#0A5B46">
+
+    <Window.Resources>
+        <Style TargetType="TextBox">
+            <Setter Property="Background" Value="#FBF6F0"/>
+        </Style>
+        <Style TargetType="TextBlock">
+            <Setter Property="Foreground" Value="White"/>
+        </Style>
+    </Window.Resources>
+
+
+    <Grid Margin="10">
+
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <!-- Master: Liste -->
+        <DockPanel>
+            <TextBlock DockPanel.Dock="Top" Margin="0,0,0,5"
+                       Text="{Binding Count, StringFormat=Meine Pflanzen: {0}}"/>
+            <Button DockPanel.Dock="Bottom" Content="Löschen" Click="Loeschen_Click"/>
+            <Button DockPanel.Dock="Bottom" Content="Neue Pflanze" Click="Neu_Click"/>
+            <ListBox x:Name="Liste" ItemsSource="{Binding}">
+                <ListBox.ItemTemplate>
+                    <DataTemplate>
+                        <StackPanel Margin="2">
+                            <TextBlock Text="{Binding Name}" FontWeight="Bold"/>
+                            <TextBlock x:Name="Info"
+                                       Text="{Binding NextWatering, StringFormat='nächstes Gießen: {0:dd.MM.yyyy}'}"/>
+                        </StackPanel>
+                        <DataTemplate.Triggers>
+                            <!-- rot, wenn die Pflanze durstig ist -->
+                            <DataTrigger Binding="{Binding IsThirsty}" Value="True">
+                                <Setter TargetName="Info" Property="Foreground" Value="Red"/>
+                            </DataTrigger>
+                        </DataTemplate.Triggers>
+                    </DataTemplate>
+                </ListBox.ItemTemplate>
+            </ListBox>
+        </DockPanel>
+
+        <!-- Detail: ausgewählte Pflanze -->
+        <StackPanel Grid.Column="1" Margin="10,0,0,0"
+                    DataContext="{Binding ElementName=Liste, Path=SelectedItem}">
+            <TextBlock Text="Name"/>
+            <TextBox Text="{Binding Name, UpdateSourceTrigger=PropertyChanged}"/>
+
+            <TextBlock Margin="0,10,0,0"
+                       Text="{Binding IntervalDays, StringFormat=Gießen alle {0} Tage}"/>
+            <Slider Minimum="1" Maximum="30" TickFrequency="1" IsSnapToTickEnabled="True"
+                    Value="{Binding IntervalDays}"/>
+
+            <TextBlock Margin="0,10,0,0" Text="Zuletzt gegossen"/>
+            <DatePicker SelectedDate="{Binding LastWatered}"/>
+
+            <Button Margin="0,10,0,0" Content="Jetzt gießen" Click="Giessen_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>

@@ -6,7 +6,7 @@ using System.Linq;
 using System.Threading.Tasks;
 using System.Windows;
 
-namespace MovieShelf
+namespace PlantTracker
 {
     /// <summary>
     /// Interaction logic for App.xaml
